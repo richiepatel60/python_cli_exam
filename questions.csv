@@ -1,0 +1,12 @@
+num,question,option1,option2,option3,option4,correctoption
+1,2+2?,op1=3,op2=4,op3=5,op4=6,op2
+2,5*5?,op1=10,op2=20,op3=25,op4=30,op3
+3,2*2 ans is,op1=4,op2=5,op3=6,op4=7,op1
+4,capital of India,op1=Delhi,op2=Blr,op3=Mum,op4=Chn,op1
+5,Linux is a _____,op1=App,op2=OS,op3=Game,op4=Antivirus,op2
+6,Windows latest version is _____,op1=10,op2=8,op3=11,op4=12,op3
+7,What is 5+5?,op1=10,op2=11,op3=9,op4=12,op1
+8,What is Python?,op1=Coding Language,op2=OS,op3=Scripting Language,op4=Software,op3
+9,What is 13*5?,op1=65,op2=75,op3=70,op4=80,op1
+10,Full form of GUI is _____,op1=Game under interferance,op2=Graphical user internet,op3=Graphics user interface,op4=Graphical user interfae,op4
+11,66+20=,op1=33,op2=48,op3=22,op4=86,op4
